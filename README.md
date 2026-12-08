@@ -39,16 +39,16 @@ This is my portfolio for ITAI 4374. Every lab and assignment has its own folder 
 Monica-Joya-AI-Neuroscience/
 ├── README.md
 ├── Labs/
-│   ├── L02/   README.md + submitted work
-│   ├── L04/
-│   ├── L05/
-│   ├── L07/   notebook + evidence/ screenshots
-│   ├── L10/   report + loop diagram
-│   └── B01/   notebook + written analysis (bonus)
+│   ├── L02/   README.md + notebook
+│   ├── L04/   README.md + notebook
+│   ├── L05/   README.md + notebook
+│   ├── L07/   README.md + notebook + evidence/ screenshots
+│   ├── L10/   README.md + report + loop diagram
+│   └── B01/   README.md + notebook + written analysis (bonus)
 └── Assignments/
-    ├── A01/
-    ├── A03/
-    ├── A04/   Wolfram notebook + PDF export
-    ├── Midterm/   report + evidence/ screenshots
-    └── Final/   report + video + evidence/ screenshots
+    ├── A01/   README.md + report
+    ├── A03/   README.md + report
+    ├── A04/   README.md + Wolfram notebook + PDF export
+    ├── Midterm/   README.md + report + evidence/ screenshots
+    └── Final/   README.md + report + video + evidence/ screenshots
 ```
